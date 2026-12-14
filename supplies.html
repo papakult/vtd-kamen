@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>Строительные материалы, техника и спецодежда | ВТД Камень</title>
+<meta name="description" content="Спецодежда, холодильники, стиральные машины, кондиционеры, котлы, радиаторы, плитка, панели, оконные и фасадные системы.">
+<meta property="og:title" content="Строительные материалы, техника и спецодежда | ВТД Камень">
+<meta property="og:description" content="10 категорий продукции. Выберите товары для своей заявки или скачайте коммерческое предложение в PDF.">
+<link rel="canonical" href="https://kamenvtd.ru/supplies.html">
+<meta property="og:image" content="https://kamenvtd.ru/products/supplies/18-15-1.webp">
+<meta property="og:url" content="https://kamenvtd.ru/supplies.html">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="supplies.css?v=2">
+<script defer src="supplies.js?v=2"></script>
+</head>
+<body>
+<a class="skip" href="#catalog">К каталогу</a>
+<header class="supplies-top">
+<a class="brand" href="index.html"><span>Всероссийский<br>торговый дом "Камень"</span></a>
+<nav><a href="index.html#directions">Все направления</a>
+<button class="request" data-list hidden><svg width="19" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="14" height="15" rx="2"/><path d="M6 8h8M6 12h6"/></svg> Заявка <b id="amount">0</b></button></nav>
+</header>
+<main>
+<div class="showcase">
+<img id="scene" src="products/supplies/18-15-1.webp" alt="Панорамное остекление гостиной" fetchpriority="high">
+<div class="intro"><h1>Строительные материалы, техника и спецодежда</h1>
+<p>Выберите товары из разных категорий и соберите их в одну заявку.</p>
+<div class="intro-actions"><a class="gold" href="#catalog">Выбрать продукцию <svg width="17" height="20" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2v15M2 10l7 7 7-7"/></svg></a>
+<a class="download-offer" href="kamen-supplies.pdf" download="Камень. Строительные материалы, техника и спецодежда.pdf" type="application/pdf" aria-label="Скачать коммерческое предложение, PDF, 2,9 МБ"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать КП <span>PDF, 2,9 МБ</span></a>
+</div></div>
+<div id="gallery" hidden><a id="sceneLink" href="#eco7000">AKFA 7000 ECO</a>
+<button data-dir="-1" aria-label="Предыдущее фото"></button><button data-dir="1" aria-label="Следующее фото"></button></div>
+</div>
+<div id="catalog">
+<div class="shophead"><h2>Каталог продукции</h2>
+<label id="searchbar" hidden><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" placeholder="Название, серия или артикул" aria-label="Поиск по всем категориям"></label></div>
+<nav class="choices" aria-label="Категории продукции">
+<a href="#pvh" data-filter="pvh"><img src="products/supplies/sm-18-11-0.webp" alt=""><span>Окна и двери из ПВХ</span></a>
+<a href="#alu" data-filter="alu"><img src="products/supplies/sm-8-3-0.webp" alt=""><span>Алюминиевые системы</span></a>
+<a href="#workwear" data-filter="workwear"><img src="products/supplies/sm-workwear.webp" alt=""><span>Спецодежда</span></a>
+<a href="#appliances" data-filter="appliances"><img src="products/supplies/sm-fridge.webp" alt=""><span>Бытовая техника</span></a>
+<a href="#climate" data-filter="climate"><img src="products/supplies/sm-cooling.webp" alt=""><span>Кондиционеры и котлы</span></a>
+<a href="#tiles" data-filter="tiles"><img src="products/supplies/sm-tile7.webp" alt=""><span>Керамическая плитка</span></a>
+<a href="#panels" data-filter="panels"><img src="products/supplies/sm-17-12-0.webp" alt=""><span>Фасадные панели</span></a>
+<a href="#heat" data-filter="heat"><img src="products/supplies/sm-1-23-0.webp" alt=""><span>Радиаторы отопления</span></a>
+<a href="#profiles" data-filter="profiles"><img src="products/supplies/sm-3-20-1.webp" alt=""><span>Профили BENKAM</span></a>
+<a href="#hardware" data-filter="hardware"><img src="products/supplies/sm-18-40-0.webp" alt=""><span>Фурнитура</span></a>
+</nav>
+<div class="tools" hidden><button id="all">Все товары</button><a class="up" href="#catalog">Категории</a><span aria-live="polite" id="results"></span><button class="mini" data-list hidden>Заявка <span>0</span></button></div>
+<div id="empty" hidden><h3>Ничего не нашли</h3><p>Попробуйте название серии без цифр или часть артикула.</p><button class="gold" id="clear">Сбросить поиск</button></div>
+<section class="family" id="pvh"><div class="heading"><h2>Окна и двери из ПВХ</h2><p>Укажите размеры проема, число створок, способ открывания и цвет профиля. Для готового проекта приложите спецификацию к письму.</p></div><div class="listing">
+<article id="infinity8000" data-alt="" data-title="Профильная система ПВХ Engelberg Infinity 8000">
+<a class="view" href="products/supplies/18-5-0.webp"><img src="products/supplies/sm-18-5-0.webp" alt="Профильная система ПВХ Engelberg Infinity 8000" loading="lazy" decoding="async"><h3>Профильная система ПВХ Engelberg Infinity 8000</h3></a>
+<p class="sub">Рама 80 мм</p><p class="notes">Варианты остекления по техническому каталогу серии составляют 24, 32 и 42 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="elite7000" data-alt="" data-title="Профильная система ПВХ AKFA ELITE 7000">
+<a class="view" href="products/supplies/18-11-0.webp"><img src="products/supplies/sm-18-11-0.webp" alt="Профильная система ПВХ AKFA ELITE 7000" loading="lazy" decoding="async"><h3>Профильная система ПВХ AKFA ELITE 7000</h3></a>
+<p class="sub">Рама 70 мм</p><p class="notes">Для этой серии указаны варианты остекления 20, 24, 32, 36 и 42 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="eco7000" data-alt="" data-title="Профильная система ПВХ AKFA 7000 ECO">
+<a class="view" href="products/supplies/18-14-0.webp"><img src="products/supplies/sm-18-14-0.webp" alt="Профильная система ПВХ AKFA 7000 ECO" loading="lazy" decoding="async"><h3>Профильная система ПВХ AKFA 7000 ECO</h3></a>
+<p class="sub">Рама 70 мм</p><p class="notes">Профильная система под остекление 20 или 24 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="engelberg7000" data-alt="" data-title="Профильная система ПВХ Engelberg 7000">
+<a class="view" href="products/supplies/18-8-0.webp"><img src="products/supplies/sm-18-8-0.webp" alt="Профильная система ПВХ Engelberg 7000" loading="lazy" decoding="async"><h3>Профильная система ПВХ Engelberg 7000</h3></a>
+<p class="sub">Пятикамерная рама 70 мм</p><p class="notes">Для подбора стеклопакета уточним исполнение рамы и створки по спецификации.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="akfa6500" data-alt="" data-title="Профильная система ПВХ AKFA 6500">
+<a class="view" href="products/supplies/18-17-0.webp"><img src="products/supplies/sm-18-17-0.webp" alt="Профильная система ПВХ AKFA 6500" loading="lazy" decoding="async"><h3>Профильная система ПВХ AKFA 6500</h3></a>
+<p class="sub">Оконная система</p><p class="notes">В заявке можно указать цвет ламинации снаружи и со стороны помещения.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="elite6000" data-alt="" data-title="Профильная система ПВХ AKFA ELITE 6000">
+<a class="view" href="products/supplies/18-20-0.webp"><img src="products/supplies/sm-18-20-0.webp" alt="Профильная система ПВХ AKFA ELITE 6000" loading="lazy" decoding="async"><h3>Профильная система ПВХ AKFA ELITE 6000</h3></a>
+<p class="sub">Рама 60 мм</p><p class="notes">В спецификации серии приведены варианты остекления 20 и 32 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="quattro6000" data-alt="" data-title="Профильная система ПВХ AKFA QUATTRO 6000">
+<a class="view" href="products/supplies/18-23-0.webp"><img src="products/supplies/sm-18-23-0.webp" alt="Профильная система ПВХ AKFA QUATTRO 6000" loading="lazy" decoding="async"><h3>Профильная система ПВХ AKFA QUATTRO 6000</h3></a>
+<p class="sub">Четырехкамерная система</p><p class="notes">Для расчета отметьте на схеме открывающиеся и глухие части окна.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="trio6000" data-alt="" data-title="Профильная система ПВХ AKFA TRIO 6000">
+<a class="view" href="products/supplies/18-26-0.webp"><img src="products/supplies/sm-18-26-0.webp" alt="Профильная система ПВХ AKFA TRIO 6000" loading="lazy" decoding="async"><h3>Профильная система ПВХ AKFA TRIO 6000</h3></a>
+<p class="sub">Оконная система с армированием</p><p class="notes">Армирующий профиль устанавливают во внутреннюю камеру. Тип усиления подбирается по размерам конструкции.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="trio6000eco" data-alt="" data-title="Профильная система ПВХ AKFA TRIO 6000 ECO">
+<a class="view" href="products/supplies/18-29-0.webp"><img src="products/supplies/sm-18-29-0.webp" alt="Профильная система ПВХ AKFA TRIO 6000 ECO" loading="lazy" decoding="async"><h3>Профильная система ПВХ AKFA TRIO 6000 ECO</h3></a>
+<p class="sub">Оконная система</p><p class="notes">Исполнение ECO серии TRIO. В заявке укажите размеры каждого блока и схему открывания.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="trio5800" data-alt="" data-title="Профильная система ПВХ AKFA TRIO 5800">
+<a class="view" href="products/supplies/18-32-0.webp"><img src="products/supplies/sm-18-32-0.webp" alt="Профильная система ПВХ AKFA TRIO 5800" loading="lazy" decoding="async"><h3>Профильная система ПВХ AKFA TRIO 5800</h3></a>
+<p class="sub">Контурное армирование</p><p class="notes">Многокамерный профиль с дополнительным армированием по контуру.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="inslider" data-alt="" data-title="Раздвижная система ПВХ AKFA INSLIDER">
+<a class="view" href="products/supplies/27-3-0.webp"><img src="products/supplies/sm-27-3-0.webp" alt="Раздвижная система ПВХ AKFA INSLIDER" loading="lazy" decoding="async"><h3>Раздвижная система ПВХ AKFA INSLIDER</h3></a>
+<p class="sub">Двухрельсовая рама 107 мм</p><p class="notes">Размер неподвижной рамы составляет 127 мм. Для подбора укажите число подвижных створок и направление сдвига.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="sill" data-alt="" data-title="Подоконники ПВХ AKFA">
+<a class="view" href="products/supplies/18-39-1.webp"><img src="products/supplies/sm-18-39-1.webp" alt="Подоконники ПВХ AKFA" loading="lazy" decoding="async"><h3>Подоконники ПВХ AKFA</h3></a>
+<p class="sub">Отделка оконного проема</p><p class="notes">Укажите длину и глубину подоконника, цвет покрытия и количество торцевых заглушек.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+</div></section>
+<section class="family" id="alu"><div class="heading"><h2>Алюминиевые системы</h2><p>Для подбора профиля укажите размеры конструкции, тип открывания и требования к остеклению. Чертеж можно приложить к письму.</p></div><div class="listing">
+<article id="bkf50" data-alt="" data-title="Фасадная система AKFA BKF 50">
+<a class="view" href="products/supplies/8-3-0.webp"><img src="products/supplies/sm-8-3-0.webp" alt="Фасадная система AKFA BKF 50" loading="lazy" decoding="async"><h3>Фасадная система AKFA BKF 50</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Структурное остекление фасадов, витражей и внутренних перегородок.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkh65" data-alt="" data-title="Подъемно-раздвижная система AKFA BKH 65 HS-Portal">
+<a class="view" href="products/supplies/9-4-0.webp"><img src="products/supplies/sm-9-4-0.webp" alt="Подъемно-раздвижная система AKFA BKH 65 HS-Portal" loading="lazy" decoding="async"><h3>Подъемно-раздвижная система AKFA BKH 65 HS-Portal</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Для широких проемов. При повороте ручки створка приподнимается и перемещается вдоль направляющей.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkc123" data-alt="жалюзи алюминиевые шторы ламели" data-title="Наружная солнцезащитная система AKFA BKC 123">
+<a class="view" href="products/supplies/alu119.webp"><img src="products/supplies/sm-alu119.webp" alt="Наружная солнцезащитная система AKFA BKC 123" loading="lazy" decoding="async"><h3>Наружная солнцезащитная система AKFA BKC 123</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Алюминиевые ламели с вертикальным или горизонтальным креплением. Размер несущей ламели 38 × 70 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkt67" data-alt="" data-title="Оконно-дверная система AKFA BKT 67">
+<a class="view" href="products/supplies/alu25.webp"><img src="products/supplies/sm-alu25.webp" alt="Оконно-дверная система AKFA BKT 67" loading="lazy" decoding="async"><h3>Оконно-дверная система AKFA BKT 67</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Алюминиевый профиль с терморазрывом для оконных и дверных блоков.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkt77" data-alt="" data-title="Оконно-дверная система AKFA BKT 77">
+<a class="view" href="products/supplies/11-1-1.webp"><img src="products/supplies/sm-11-1-1.webp" alt="Оконно-дверная система AKFA BKT 77" loading="lazy" decoding="async"><h3>Оконно-дверная система AKFA BKT 77</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Базовые размеры рамы и створки составляют 69 и 77 мм соответственно.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkt57" data-alt="" data-title="Оконно-дверная система AKFA BKT 57">
+<a class="view" href="products/supplies/alu13.webp"><img src="products/supplies/sm-alu13.webp" alt="Оконно-дверная система AKFA BKT 57" loading="lazy" decoding="async"><h3>Оконно-дверная система AKFA BKT 57</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Профили для оконных и дверных блоков. Для расчета нужны размеры рамы и створок.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkt65" data-alt="" data-title="Оконно-дверная система AKFA BKT 65">
+<a class="view" href="products/supplies/alu19.webp"><img src="products/supplies/sm-alu19.webp" alt="Оконно-дверная система AKFA BKT 65" loading="lazy" decoding="async"><h3>Оконно-дверная система AKFA BKT 65</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Система теплого остекления для жилых и общественных зданий.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkt70" data-alt="" data-title="Оконно-дверная система AKFA BKT 70">
+<a class="view" href="products/supplies/alu31.webp"><img src="products/supplies/sm-alu31.webp" alt="Оконно-дверная система AKFA BKT 70" loading="lazy" decoding="async"><h3>Оконно-дверная система AKFA BKT 70</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Профили с терморазрывом. Укажите вид заполнения и схему открывания.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkt78" data-alt="" data-title="Оконно-дверная система AKFA BKT 78">
+<a class="view" href="products/supplies/alu43.webp"><img src="products/supplies/sm-alu43.webp" alt="Оконно-дверная система AKFA BKT 78" loading="lazy" decoding="async"><h3>Оконно-дверная система AKFA BKT 78</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Теплое алюминиевое остекление. Для подбора комплектации потребуется схема блока.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkt98" data-alt="" data-title="Оконная система AKFA BKT 98">
+<a class="view" href="products/supplies/alu49.webp"><img src="products/supplies/sm-alu49.webp" alt="Оконная система AKFA BKT 98" loading="lazy" decoding="async"><h3>Оконная система AKFA BKT 98</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Система теплого остекления. Исполнение согласуем по узлу примыкания и размерам проема.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkh20" data-alt="" data-title="Раздвижная система AKFA BKH 20">
+<a class="view" href="products/supplies/alu60.webp"><img src="products/supplies/sm-alu60.webp" alt="Раздвижная система AKFA BKH 20" loading="lazy" decoding="async"><h3>Раздвижная система AKFA BKH 20</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Створки сдвигаются в плоскости проема. При расчете учитываем число направляющих и створок.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkh35" data-alt="" data-title="Раздвижная система AKFA BKH 35">
+<a class="view" href="products/supplies/alu63.webp"><img src="products/supplies/sm-alu63.webp" alt="Раздвижная система AKFA BKH 35" loading="lazy" decoding="async"><h3>Раздвижная система AKFA BKH 35</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Для остекления террас и зимних садов с выходом в сад.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkh38" data-alt="" data-title="Раздвижная система AKFA BKH 38">
+<a class="view" href="products/supplies/alu67.webp"><img src="products/supplies/sm-alu67.webp" alt="Раздвижная система AKFA BKH 38" loading="lazy" decoding="async"><h3>Раздвижная система AKFA BKH 38</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Для раздвижных дверей и остекления широких проемов.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkg40" data-alt="" data-title="Складная система AKFA BKG 40">
+<a class="view" href="products/supplies/alu77.webp"><img src="products/supplies/sm-alu77.webp" alt="Складная система AKFA BKG 40" loading="lazy" decoding="async"><h3>Складная система AKFA BKG 40</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Секции сдвигаются и складываются у края проема. Укажите сторону складывания.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkg77" data-alt="" data-title="Складная оконно-дверная система AKFA BKG 77">
+<a class="view" href="products/supplies/alu81.webp"><img src="products/supplies/sm-alu81.webp" alt="Складная оконно-дверная система AKFA BKG 77" loading="lazy" decoding="async"><h3>Складная оконно-дверная система AKFA BKG 77</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Панорамное остекление со складными створками. Базовый размер системы 77 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bko40" data-alt="" data-title="Система офисных перегородок AKFA BKO 40">
+<a class="view" href="products/supplies/alu87.webp"><img src="products/supplies/sm-alu87.webp" alt="Система офисных перегородок AKFA BKO 40" loading="lazy" decoding="async"><h3>Система офисных перегородок AKFA BKO 40</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Для разделения рабочих зон с прозрачным или непрозрачным заполнением.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ako90" data-alt="" data-title="Система офисных перегородок AKFA AKO 90">
+<a class="view" href="products/supplies/alu91.webp"><img src="products/supplies/sm-alu91.webp" alt="Система офисных перегородок AKFA AKO 90" loading="lazy" decoding="async"><h3>Система офисных перегородок AKFA AKO 90</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Стеклянные перегородки на алюминиевом каркасе для офисов и переговорных.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkf48" data-alt="" data-title="Фасадная система AKFA BKF 48">
+<a class="view" href="products/supplies/alu97.webp"><img src="products/supplies/sm-alu97.webp" alt="Фасадная система AKFA BKF 48" loading="lazy" decoding="async"><h3>Фасадная система AKFA BKF 48</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Для наружного остекления зданий. Для подбора потребуется схема разбивки фасада.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bvf47" data-alt="" data-title="Система вентилируемого фасада AKFA BVF 47">
+<a class="view" href="products/supplies/17-39-0.webp"><img src="products/supplies/sm-17-39-0.webp" alt="Система вентилируемого фасада AKFA BVF 47" loading="lazy" decoding="async"><h3>Система вентилируемого фасада AKFA BVF 47</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Подсистема для навесной облицовки. Укажите материал облицовки и тип основания.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bkgf90" data-alt="" data-title="Система стеклянных ограждений AKFA BKGF 90">
+<a class="view" href="products/supplies/alu115.webp"><img src="products/supplies/sm-alu115.webp" alt="Система стеклянных ограждений AKFA BKGF 90" loading="lazy" decoding="async"><h3>Система стеклянных ограждений AKFA BKGF 90</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Для ограждений со стеклянным заполнением. Укажите длину, высоту и способ крепления.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="pergola" data-alt="" data-title="Алюминиевая пергола AKFA Pergola">
+<a class="view" href="products/supplies/alu111.webp"><img src="products/supplies/sm-alu111.webp" alt="Алюминиевая пергола AKFA Pergola" loading="lazy" decoding="async"><h3>Алюминиевая пергола AKFA Pergola</h3></a>
+<p class="sub">Алюминиевые системы</p><p class="notes">Солнцезащита открытых площадок и террас с ламельной кровлей.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+</div></section>
+<section class="family" id="workwear"><div class="heading"><h2>Спецодежда</h2><p>Укажите сезон, размеры, рост и количество комплектов. Для партии на бригаду приложите размерную ведомость без персональных данных. </p></div><div class="uniforms"><figure><a href="products/supplies/workwear.webp" aria-label="Увеличить иллюстрацию спецодежды"><img src="products/supplies/workwear.webp" alt="Рабочие куртки в швейном цехе" loading="lazy"></a><figcaption>Пример рабочей одежды. Цвет и ткань подберем по заявке.</figcaption></figure><div class="listing"><article id="work-suits" class="example" data-alt="спецовка летняя спецодежда рабочие костюмы брюки куртки Кос781" data-title="Рабочий костюм с брюками">
+<a class="view" href="products/supplies/workwear.webp"><h3>Рабочий костюм с брюками</h3></a>
+<p class="sub">Куртка и брюки</p><p class="notes">Укажите сезон, размеры и рост. Если нужен определенный цвет ткани или расположение карманов, добавьте описание к заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="bib-suits" class="example" data-alt="спецовка полукомбинезоны куртки Кос780" data-title="Рабочий костюм с полукомбинезоном">
+<a class="view" href="products/supplies/workwear.webp"><h3>Рабочий костюм с полукомбинезоном</h3></a>
+<p class="sub">Куртка и полукомбинезон</p><p class="notes">Укажите размеры и рост сотрудников, условия работы и пожелания к ткани. Для подбора по образцу приложите его фото к письму.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="winter-suits" class="example" data-alt="теплый костюм зимняя зимний утепленные рабочие костюмы куртки" data-title="Утепленная спецодежда">
+<a class="view" href="products/supplies/workwear.webp"><h3>Утепленная спецодежда</h3></a>
+<p class="sub">Комплекты для холодного сезона</p><p class="notes">Укажите, где будет работать бригада, на улице или в неотапливаемом помещении. Добавьте ожидаемую температуру и нужное количество комплектов каждого размера.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article></div></div></section>
+<section class="family" id="appliances"><div class="heading"><h2>Бытовая техника</h2><p>Холодильники и стиральные машины подбираем под размеры помещения и объем закупки. Конкретные модели и комплектацию согласуем по заявке.</p></div><div class="listing"><article id="refrigerators" class="example" data-alt="холодильник холодильное оборудование морозильник" data-title="Бытовые холодильники">
+<a class="view" href="products/supplies/fridge.webp"><img src="products/supplies/sm-fridge.webp" alt="Бытовые холодильники" loading="lazy" decoding="async"><h3>Бытовые холодильники</h3></a>
+<p class="sub">Подбор по объему и габаритам</p><p class="notes">Укажите ширину и высоту ниши, полезный объем и нужна ли морозильная камера. Для комплектации нескольких помещений добавьте количество холодильников.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="washing-machines" class="example" data-alt="стиральная машина стиралка стиральных машин" data-title="Стиральные машины">
+<a class="view" href="products/supplies/washer.webp"><img src="products/supplies/sm-washer.webp" alt="Стиральные машины" loading="lazy" decoding="async"><h3>Стиральные машины</h3></a>
+<p class="sub">Подбор по загрузке и глубине корпуса</p><p class="notes">Укажите вес белья в килограммах и допустимую глубину корпуса. Отметьте, какая загрузка нужна, фронтальная или вертикальная. Если машина будет стоять под столешницей, добавьте высоту проема.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article></div></section>
+<section class="family" id="climate"><div class="heading"><h2>Кондиционеры и котлы</h2><p>Для подбора климатической техники и котлов укажите параметры объекта. Точную модель и исполнение согласуем после получения вашего запроса.</p></div><div class="listing"><article id="air-conditioners" class="example" data-alt="кондиционер сплит-системы климатическое оборудование" data-title="Кондиционеры">
+<a class="view" href="products/supplies/cooling.webp"><img src="products/supplies/sm-cooling.webp" alt="Кондиционеры" loading="lazy" decoding="async"><h3>Кондиционеры</h3></a>
+<p class="sub">Для жилых и коммерческих помещений</p><p class="notes">Укажите назначение и площадь каждого помещения, высоту потолков и число блоков. Отметьте, нужен ли режим обогрева.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="heating-boilers" class="example" data-alt="котел отопления котлы водяное отопление котельное оборудование" data-title="Отопительные котлы">
+<a class="view" href="products/supplies/boiler.webp"><img src="products/supplies/sm-boiler.webp" alt="Отопительные котлы" loading="lazy" decoding="async"><h3>Отопительные котлы</h3></a>
+<p class="sub">Для систем отопления зданий</p><p class="notes">Укажите назначение здания, отапливаемую площадь и вид топлива. Если есть проект, приложите требования по мощности и горячему водоснабжению.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article></div></section>
+<section class="family" id="tiles"><div class="heading"><h2>Керамическая плитка</h2><p>Выберите рисунок в палитре коллекции. В заявке укажите код модели и площадь в м². Перед заказом согласуем тон, калибр и количество упаковок.</p></div><div class="listing">
+<article id="ceramics7" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Engraving 60 × 120 см">
+<a class="view" href="products/supplies/tile7.webp"><img src="products/supplies/sm-tile7.webp" alt="Керамическая плитка AKFA Ceramics Engraving" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Engraving</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Резной рисунок под камень. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette7.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics1" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Wooden Carving 60 × 120 см">
+<a class="view" href="products/supplies/tile1.webp"><img src="products/supplies/sm-tile1.webp" alt="Керамическая плитка AKFA Ceramics Wooden Carving" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Wooden Carving</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Древесная фактура и геометрические декоры. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette1.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics12" data-alt="60x60 60х60" data-title="Керамическая плитка AKFA Ceramics GT Series 60 × 60 см">
+<a class="view" href="products/supplies/tile12.webp"><img src="products/supplies/sm-tile12.webp" alt="Керамическая плитка AKFA Ceramics GT Series" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics GT Series</h3></a>
+<p class="sub">60 × 60 см</p><p class="notes">Темные тона и рисунки под камень. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette12.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics3" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Cement 60 × 120 см">
+<a class="view" href="products/supplies/tile3.webp"><img src="products/supplies/sm-tile3.webp" alt="Керамическая плитка AKFA Ceramics Cement" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Cement</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Матовые и рельефные декоры под цемент. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette3.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics2" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Rainbow 60 × 120 см">
+<a class="view" href="products/supplies/tile2.webp"><img src="products/supplies/sm-tile2.webp" alt="Керамическая плитка AKFA Ceramics Rainbow" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Rainbow</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Цветные градиенты с зернистой поверхностью. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette2.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics4" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Plain Color 60 × 120 см">
+<a class="view" href="products/supplies/tile4.webp"><img src="products/supplies/sm-tile4.webp" alt="Керамическая плитка AKFA Ceramics Plain Color" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Plain Color</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Однотонные поверхности. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette4.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics5" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Dry Granule Mold 60 × 120 см">
+<a class="view" href="products/supplies/tile5.webp"><img src="products/supplies/sm-tile5.webp" alt="Керамическая плитка AKFA Ceramics Dry Granule Mold" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Dry Granule Mold</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Зернистая рельефная поверхность. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette5.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics6" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Semi-Polished Dry Grain 60 × 120 см">
+<a class="view" href="products/supplies/tile6.webp"><img src="products/supplies/sm-tile6.webp" alt="Керамическая плитка AKFA Ceramics Semi-Polished Dry Grain" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Semi-Polished Dry Grain</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Частичная полировка. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette6.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics8" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Black Embryo 60 × 120 см">
+<a class="view" href="products/supplies/tile8.webp"><img src="products/supplies/sm-tile8.webp" alt="Керамическая плитка AKFA Ceramics Black Embryo" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Black Embryo</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Темная основа с контрастными прожилками. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette8.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics9" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Gilding 60 × 120 см">
+<a class="view" href="products/supplies/tile9.webp"><img src="products/supplies/sm-tile9.webp" alt="Керамическая плитка AKFA Ceramics Gilding" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Gilding</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Светлые и контрастные минеральные рисунки. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette9.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics10" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics Glossy Surface 60 × 120 см">
+<a class="view" href="products/supplies/tile10.webp"><img src="products/supplies/sm-tile10.webp" alt="Керамическая плитка AKFA Ceramics Glossy Surface" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics Glossy Surface</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Глянцевая поверхность. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette10.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics11" data-alt="60x120 60х120" data-title="Керамическая плитка AKFA Ceramics GT Series 60 × 120 см">
+<a class="view" href="products/supplies/tile11.webp"><img src="products/supplies/sm-tile11.webp" alt="Керамическая плитка AKFA Ceramics GT Series" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics GT Series</h3></a>
+<p class="sub">60 × 120 см</p><p class="notes">Крупный формат с каменной фактурой. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette11.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics13" data-alt="60x60 60х60" data-title="Керамическая плитка AKFA Ceramics GP Series 60 × 60 см">
+<a class="view" href="products/supplies/tile13.webp"><img src="products/supplies/sm-tile13.webp" alt="Керамическая плитка AKFA Ceramics GP Series" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics GP Series</h3></a>
+<p class="sub">60 × 60 см</p><p class="notes">Рельеф и мозаичные декоры. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette13.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="ceramics14" data-alt="30x60 30х60" data-title="Керамическая плитка AKFA Ceramics серия YX36 30 × 60 см">
+<a class="view" href="products/supplies/tile14.webp"><img src="products/supplies/sm-tile14.webp" alt="Керамическая плитка AKFA Ceramics серия YX36" loading="lazy" decoding="async"><h3>Керамическая плитка AKFA Ceramics серия YX36</h3></a>
+<p class="sub">30 × 60 см</p><p class="notes">Светлые и серые декоры. В палитре под каждым образцом указан код модели.</p><a class="palette" href="products/supplies/palette14.webp" target="_blank" rel="noopener">Палитра и коды моделей</a>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+</div></section>
+<section class="family" id="panels"><div class="heading"><h2>Фасадные панели</h2><p>Укажите код декора и площадь облицовки. Для подбора панели нужны толщина листа и требования проекта к составу панели.</p></div><div class="listing">
+<article id="panel-mat" data-alt="акп" data-title="Алюминиевая композитная панель AKFA BUILD матовая">
+<a class="view" href="products/supplies/17-22-0.webp"><img src="products/supplies/sm-17-22-0.webp" alt="Алюминиевая композитная панель AKFA BUILD матовая" loading="lazy" decoding="async"><h3>Алюминиевая композитная панель AKFA BUILD матовая</h3></a>
+<p class="sub">Лист 1 220 × 2 440 мм, толщина 4 мм</p><p class="notes">Примеры декоров по каталогу. Белый 780, мокрый асфальт 782, темно-серый 784, медный 703, желтый F8. На фото показан пример облицовки.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="panel-gloss" data-alt="акп" data-title="Алюминиевая композитная панель AKFA BUILD глянцевая">
+<a class="view" href="products/supplies/17-30-1.webp"><img src="products/supplies/sm-17-30-1.webp" alt="Алюминиевая композитная панель AKFA BUILD глянцевая" loading="lazy" decoding="async"><h3>Алюминиевая композитная панель AKFA BUILD глянцевая</h3></a>
+<p class="sub">Лист 1 220 × 2 440 мм, толщина 4 мм</p><p class="notes">Примеры декоров по каталогу. Белый 771, красный 785, темно-синий 783, черный 781, коричневый 779, молочный 773. На фото показан пример облицовки.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="panel-wood" data-alt="акп" data-title="Алюминиевая композитная панель AKFA BUILD с декором под дерево">
+<a class="view" href="products/supplies/17-7-2.webp"><img src="products/supplies/sm-17-7-2.webp" alt="Алюминиевая композитная панель AKFA BUILD с декором под дерево" loading="lazy" decoding="async"><h3>Алюминиевая композитная панель AKFA BUILD с декором под дерево</h3></a>
+<p class="sub">Лист 1 220 × 2 440 мм, толщина 4 мм</p><p class="notes">Примеры декоров по каталогу. Дуб мокко 777, золотой дуб ламинат 778, золотой дуб вакуум 778/1, золотой дуб белый 800. На фото показан пример облицовки.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="panel-stone" data-alt="акп" data-title="Алюминиевая композитная панель AKFA BUILD с декором под камень">
+<a class="view" href="products/supplies/17-36-0.webp"><img src="products/supplies/sm-17-36-0.webp" alt="Алюминиевая композитная панель AKFA BUILD с декором под камень" loading="lazy" decoding="async"><h3>Алюминиевая композитная панель AKFA BUILD с декором под камень</h3></a>
+<p class="sub">Лист 1 220 × 2 440 мм, толщина 4 мм</p><p class="notes">Примеры декоров по каталогу. Мрамор 802, молочный мраморный 791, белый 3D камень 700. На фото показан пример облицовки.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+</div></section>
+<section class="family" id="heat"><div class="heading"><h2>Радиаторы отопления</h2><p>Укажите число радиаторов, размеры и тип подключения. Для секционных моделей добавьте количество секций и межосевое расстояние. Для подбора по проекту приложите ведомость отопительных приборов.</p></div><div class="listing">
+<article id="panel-radiators" class="example" data-alt="панельный радиатор батареи" data-title="Панельные радиаторы отопления">
+<a class="view" href="products/supplies/panel.webp"><img src="products/supplies/sm-panel.webp" alt="Панельные радиаторы отопления" loading="lazy" decoding="async"><h3>Панельные радиаторы отопления</h3></a>
+<p class="sub">Подбор по размерам и подключению</p><p class="notes">Для подбора укажите высоту, ширину и тип подключения. Если есть ведомость отопительных приборов, приложите ее к письму.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="andromeda" data-alt="акфа akfa sira" data-title="Дизайнерский радиатор отопления Andromeda">
+<a class="view" href="products/supplies/1-23-0.webp"><img src="products/supplies/sm-1-23-0.webp" alt="Дизайнерский радиатор отопления Andromeda" loading="lazy" decoding="async"><h3>Дизайнерский радиатор отопления Andromeda</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Алюминиевые секции с округлым профилем.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="classic" data-alt="акфа akfa sira" data-title="Алюминиевый радиатор отопления Classic">
+<a class="view" href="products/supplies/1-13-3.webp"><img src="products/supplies/sm-1-13-3.webp" alt="Алюминиевый радиатор отопления Classic" loading="lazy" decoding="async"><h3>Алюминиевый радиатор отопления Classic</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">В серии два типоразмера. Высоту подбирают с учетом расстояния от пола до подоконника.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="monza" data-alt="акфа akfa sira" data-title="Алюминиевый радиатор отопления Monza">
+<a class="view" href="products/supplies/1-15-3.webp"><img src="products/supplies/sm-1-15-3.webp" alt="Алюминиевый радиатор отопления Monza" loading="lazy" decoding="async"><h3>Алюминиевый радиатор отопления Monza</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Компактный секционный радиатор для жилых помещений.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="primero" data-alt="акфа akfa sira" data-title="Алюминиевый радиатор отопления Primero">
+<a class="view" href="products/supplies/1-17-0.webp"><img src="products/supplies/sm-1-17-0.webp" alt="Алюминиевый радиатор отопления Primero" loading="lazy" decoding="async"><h3>Алюминиевый радиатор отопления Primero</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Межосевое расстояние 500 мм. Высота секции 575 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="caliente" data-alt="акфа akfa sira" data-title="Алюминиевый радиатор отопления Caliente">
+<a class="view" href="products/supplies/1-19-1.webp"><img src="products/supplies/sm-1-19-1.webp" alt="Алюминиевый радиатор отопления Caliente" loading="lazy" decoding="async"><h3>Алюминиевый радиатор отопления Caliente</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Алюминиевый радиатор с профилированными секциями.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="piuma" data-alt="акфа akfa sira" data-title="Алюминиевый радиатор отопления Piuma">
+<a class="view" href="products/supplies/1-29-2.webp"><img src="products/supplies/sm-1-29-2.webp" alt="Алюминиевый радиатор отопления Piuma" loading="lazy" decoding="async"><h3>Алюминиевый радиатор отопления Piuma</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Облегченная секционная конструкция с алюминиевым коллектором.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="perfetto" data-alt="акфа akfa sira" data-title="Алюминиевый радиатор отопления Perfetto">
+<a class="view" href="products/supplies/1-31-0.webp"><img src="products/supplies/sm-1-31-0.webp" alt="Алюминиевый радиатор отопления Perfetto" loading="lazy" decoding="async"><h3>Алюминиевый радиатор отопления Perfetto</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Цельноалюминиевый коллектор и секции с воздушными каналами.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="avangard" data-alt="акфа akfa sira" data-title="Биметаллический радиатор отопления Avangard">
+<a class="view" href="products/supplies/1-33-3.webp"><img src="products/supplies/sm-1-33-3.webp" alt="Биметаллический радиатор отопления Avangard" loading="lazy" decoding="async"><h3>Биметаллический радиатор отопления Avangard</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Для систем отопления жилых и офисных зданий. Параметры системы сверяются с паспортом модели.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benevento" data-alt="акфа akfa sira" data-title="Биметаллический радиатор отопления Benevento">
+<a class="view" href="products/supplies/1-35-2.webp"><img src="products/supplies/sm-1-35-2.webp" alt="Биметаллический радиатор отопления Benevento" loading="lazy" decoding="async"><h3>Биметаллический радиатор отопления Benevento</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Внутренний коллектор выполнен из стали.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="eterno" data-alt="акфа akfa sira" data-title="Биметаллический радиатор отопления Eterno">
+<a class="view" href="products/supplies/1-37-2.webp"><img src="products/supplies/sm-1-37-2.webp" alt="Биметаллический радиатор отопления Eterno" loading="lazy" decoding="async"><h3>Биметаллический радиатор отопления Eterno</h3></a>
+<p class="sub">Секционный радиатор</p><p class="notes">Секции с конвекционными каналами и стальным коллектором.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+</div></section>
+<section class="family" id="profiles"><div class="heading"><h2>Профили BENKAM</h2><p>В карточках приведены примеры типоразмеров. Для расчета укажите нужное сечение, длину заготовок, сплав, покрытие и общий метраж.</p></div><div class="listing">
+<article id="benkam160" data-alt="" data-title="Прямоугольная алюминиевая труба BENKAM">
+<a class="view" href="products/supplies/5-4-1.webp"><img src="products/supplies/sm-5-4-1.webp" alt="Прямоугольная алюминиевая труба BENKAM" loading="lazy" decoding="async"><h3>Прямоугольная алюминиевая труба BENKAM</h3></a>
+<p class="sub">Пример сечения 60 × 50 × 3 мм</p><p class="notes">Матрица № 160. Масса погонного метра для этого сечения составляет 1,685 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam1053" data-alt="" data-title="Квадратная алюминиевая труба BENKAM">
+<a class="view" href="products/supplies/5-8-1.webp"><img src="products/supplies/sm-5-8-1.webp" alt="Квадратная алюминиевая труба BENKAM" loading="lazy" decoding="async"><h3>Квадратная алюминиевая труба BENKAM</h3></a>
+<p class="sub">Пример сечения 30 × 30 × 2 мм</p><p class="notes">Матрица № 1053. Масса погонного метра для этого сечения составляет 0,607 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam158" data-alt="" data-title="Круглая алюминиевая труба BENKAM">
+<a class="view" href="products/supplies/5-11-1.webp"><img src="products/supplies/sm-5-11-1.webp" alt="Круглая алюминиевая труба BENKAM" loading="lazy" decoding="async"><h3>Круглая алюминиевая труба BENKAM</h3></a>
+<p class="sub">Пример сечения Ø 50 × 6,5 мм</p><p class="notes">Матрица № 158. Масса погонного метра для этого сечения составляет 2,400 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam1051" data-alt="" data-title="Неравнополочный алюминиевый уголок BENKAM">
+<a class="view" href="products/supplies/5-15-1.webp"><img src="products/supplies/sm-5-15-1.webp" alt="Неравнополочный алюминиевый уголок BENKAM" loading="lazy" decoding="async"><h3>Неравнополочный алюминиевый уголок BENKAM</h3></a>
+<p class="sub">Пример сечения 25 × 15 × 1,5 мм</p><p class="notes">Матрица № 1051. Масса погонного метра для этого сечения составляет 0,156 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam1054" data-alt="" data-title="Равнополочный алюминиевый уголок BENKAM">
+<a class="view" href="products/supplies/5-18-1.webp"><img src="products/supplies/sm-5-18-1.webp" alt="Равнополочный алюминиевый уголок BENKAM" loading="lazy" decoding="async"><h3>Равнополочный алюминиевый уголок BENKAM</h3></a>
+<p class="sub">Пример сечения 25 × 25 × 1,5 мм</p><p class="notes">Матрица № 1054. Масса погонного метра для этого сечения составляет 0,236 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam1071" data-alt="" data-title="Алюминиевый швеллер BENKAM">
+<a class="view" href="products/supplies/5-21-1.webp"><img src="products/supplies/sm-5-21-1.webp" alt="Алюминиевый швеллер BENKAM" loading="lazy" decoding="async"><h3>Алюминиевый швеллер BENKAM</h3></a>
+<p class="sub">Пример сечения 40 × 20 × 2 мм</p><p class="notes">Матрица № 1071. Масса погонного метра для этого сечения составляет 0,411 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam162" data-alt="" data-title="Алюминиевая полоса BENKAM">
+<a class="view" href="products/supplies/5-24-1.webp"><img src="products/supplies/sm-5-24-1.webp" alt="Алюминиевая полоса BENKAM" loading="lazy" decoding="async"><h3>Алюминиевая полоса BENKAM</h3></a>
+<p class="sub">Пример сечения 120 × 8 мм</p><p class="notes">Матрица № 162. Масса погонного метра для этого сечения составляет 2,592 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam1092" data-alt="" data-title="Тавровый алюминиевый профиль BENKAM">
+<a class="view" href="products/supplies/5-27-1.webp"><img src="products/supplies/sm-5-27-1.webp" alt="Тавровый алюминиевый профиль BENKAM" loading="lazy" decoding="async"><h3>Тавровый алюминиевый профиль BENKAM</h3></a>
+<p class="sub">Пример сечения 40 × 20 × 2 мм</p><p class="notes">Матрица № 1092. Масса погонного метра для этого сечения составляет 0,314 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam2722" data-alt="" data-title="Алюминиевый омега-профиль BENKAM">
+<a class="view" href="products/supplies/5-29-1.webp"><img src="products/supplies/sm-5-29-1.webp" alt="Алюминиевый омега-профиль BENKAM" loading="lazy" decoding="async"><h3>Алюминиевый омега-профиль BENKAM</h3></a>
+<p class="sub">Пример сечения 100 × 60 × 20 × 1,8 мм</p><p class="notes">Матрица № 2722. Масса погонного метра для этого сечения составляет 0,662 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam1342" data-alt="" data-title="Круглый алюминиевый пруток BENKAM">
+<a class="view" href="products/supplies/5-31-1.webp"><img src="products/supplies/sm-5-31-1.webp" alt="Круглый алюминиевый пруток BENKAM" loading="lazy" decoding="async"><h3>Круглый алюминиевый пруток BENKAM</h3></a>
+<p class="sub">Пример сечения Ø 24 мм</p><p class="notes">Матрица № 1342. Масса погонного метра для этого сечения составляет 1,225 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="benkam2012" data-alt="" data-title="Квадратный алюминиевый пруток BENKAM">
+<a class="view" href="products/supplies/5-33-1.webp"><img src="products/supplies/sm-5-33-1.webp" alt="Квадратный алюминиевый пруток BENKAM" loading="lazy" decoding="async"><h3>Квадратный алюминиевый пруток BENKAM</h3></a>
+<p class="sub">Пример сечения 8 × 8 мм</p><p class="notes">Матрица № 2012. Масса погонного метра для этого сечения составляет 0,173 кг. Другой размер можно указать в заявке.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+</div></section>
+<section class="family" id="hardware"><div class="heading"><h2>Фурнитура</h2><p>Для проверки совместимости укажите серию профиля и артикул детали. Если маркировка неизвестна, приложите к письму фото с размерами.</p></div><div class="listing">
+<article id="acs-001-f28-7001" data-alt="" data-title="Дверная ручка 28 SLIM FIX AKFA">
+<a class="view" href="products/supplies/16-7-0.webp"><img src="products/supplies/sm-16-7-0.webp" alt="Дверная ручка 28 SLIM FIX AKFA" loading="lazy" decoding="async"><h3>Дверная ручка 28 SLIM FIX AKFA</h3></a>
+<p class="sub">Артикул ACS.001.F28-7001</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 220 × 28 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-001-c77-7001" data-alt="" data-title="Ручка COMFORT AKFA">
+<a class="view" href="products/supplies/16-9-1.webp"><img src="products/supplies/sm-16-9-1.webp" alt="Ручка COMFORT AKFA" loading="lazy" decoding="async"><h3>Ручка COMFORT AKFA</h3></a>
+<p class="sub">Артикул ACS.001.C77-7001</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 250 × 29,7 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-001-frs-7014" data-alt="" data-title="Ручка FORTUNA О AKFA">
+<a class="view" href="products/supplies/16-11-0.webp"><img src="products/supplies/sm-16-11-0.webp" alt="Ручка FORTUNA О AKFA" loading="lazy" decoding="async"><h3>Ручка FORTUNA О AKFA</h3></a>
+<p class="sub">Артикул ACS.001.FRS-7014</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 40 × 229 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-001-ext-7001" data-alt="" data-title="Ручка EXTRA AKFA">
+<a class="view" href="products/supplies/16-13-0.webp"><img src="products/supplies/sm-16-13-0.webp" alt="Ручка EXTRA AKFA" loading="lazy" decoding="async"><h3>Ручка EXTRA AKFA</h3></a>
+<p class="sub">Артикул ACS.001.EXT-7001</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 112,5 × 40 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-001-cls-7008" data-alt="" data-title="Ручка CLASSIC AKFA">
+<a class="view" href="products/supplies/16-15-0.webp"><img src="products/supplies/sm-16-15-0.webp" alt="Ручка CLASSIC AKFA" loading="lazy" decoding="async"><h3>Ручка CLASSIC AKFA</h3></a>
+<p class="sub">Артикул ACS.001.CLS-7008</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 112,5 × 40 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-001-stk-7001" data-alt="" data-title="Ручка STICK AKFA">
+<a class="view" href="products/supplies/16-17-1.webp"><img src="products/supplies/sm-16-17-1.webp" alt="Ручка STICK AKFA" loading="lazy" decoding="async"><h3>Ручка STICK AKFA</h3></a>
+<p class="sub">Артикул ACS.001.STK-7001</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 140 × 28,5 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-002-007-7004" data-alt="" data-title="Оконная петля 100 AKFA">
+<a class="view" href="products/supplies/16-21-0.webp"><img src="products/supplies/sm-16-21-0.webp" alt="Оконная петля 100 AKFA" loading="lazy" decoding="async"><h3>Оконная петля 100 AKFA</h3></a>
+<p class="sub">Артикул ACS.002.007-7004</p><p class="notes">Для конструкций из ПВХ. Размеры по каталогу 100 × 15 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-002-2sk-7010" data-alt="" data-title="Оконная петля 2СК AKFA">
+<a class="view" href="products/supplies/16-21-1.webp"><img src="products/supplies/sm-16-21-1.webp" alt="Оконная петля 2СК AKFA" loading="lazy" decoding="async"><h3>Оконная петля 2СК AKFA</h3></a>
+<p class="sub">Артикул ACS.002.2SK-7010</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 145 × 55 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-015-p53-7007" data-alt="" data-title="Ответная часть замка 153 AKFA">
+<a class="view" href="products/supplies/16-25-0.webp"><img src="products/supplies/sm-16-25-0.webp" alt="Ответная часть замка 153 AKFA" loading="lazy" decoding="async"><h3>Ответная часть замка 153 AKFA</h3></a>
+<p class="sub">Артикул ACS.015.P53-7007</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 182 × 37 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-013-005-7008" data-alt="" data-title="Наружная защелка ALDOKS UZ AKFA">
+<a class="view" href="products/supplies/16-27-0.webp"><img src="products/supplies/sm-16-27-0.webp" alt="Наружная защелка ALDOKS UZ AKFA" loading="lazy" decoding="async"><h3>Наружная защелка ALDOKS UZ AKFA</h3></a>
+<p class="sub">Артикул ACS.013.005-7008</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 66 × 24 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-033-std-7001" data-alt="" data-title="Соединитель Эконом AKFA">
+<a class="view" href="products/supplies/16-37-0.webp"><img src="products/supplies/sm-16-37-0.webp" alt="Соединитель Эконом AKFA" loading="lazy" decoding="async"><h3>Соединитель Эконом AKFA</h3></a>
+<p class="sub">Артикул ACS.033.STD-7001</p><p class="notes">Для алюминиевых конструкций. Размеры по каталогу 36,5 × 17 × 24 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+<article id="acs-033-005-7005" data-alt="" data-title="Соединитель 7000 AKFA">
+<a class="view" href="products/supplies/16-43-0.webp"><img src="products/supplies/sm-16-43-0.webp" alt="Соединитель 7000 AKFA" loading="lazy" decoding="async"><h3>Соединитель 7000 AKFA</h3></a>
+<p class="sub">Артикул ACS.033.005-7005</p><p class="notes">Для конструкций из ПВХ. Размеры по каталогу 70 × 43,5 × 46 мм.</p>
+<div class="actions" hidden><button class="more">Подробнее</button><button class="pick">В заявку</button></div>
+</article>
+</div></section>
+<div class="contact"><h2>Есть готовая спецификация?</h2><p>Отправьте ее на <a href="mailto:vtd.kamen@yandex.ru">vtd.kamen@yandex.ru</a>. Укажите город доставки и желаемый срок. Наличие, комплектацию и условия поставки согласуем по вашему запросу.</p><button class="gold" data-list hidden>Моя заявка</button></div>
+</div></main>
+<footer class="base"><div><a href="index.html">ВТД "Камень"</a><a href="index.html#directions">Все направления</a><a href="kamen-supplies.pdf" download="Камень. Строительные материалы, техника и спецодежда.pdf" type="application/pdf">Скачать коммерческое предложение (PDF, 2,9 МБ)</a><a href="owner.html">О владельце</a></div>
+<p>Внешний вид спецодежды, техники и панельных радиаторов показан для примера. Точные характеристики согласуем при подборе. Материалы по строительным системам и отделке взяты из каталогов AKFA, Engelberg, BENKAM, AKFA BUILD, AKFA Ceramics и SIRA. Цвет на экране может отличаться от образца.</p></footer>
+<dialog id="detail" aria-labelledby="detailTitle"><button class="close" aria-label="Закрыть"></button><div id="info"></div></dialog>
+<dialog id="order" aria-labelledby="orderTitle">
+<button class="close" aria-label="Закрыть заявку"></button><h2 id="orderTitle">Заявка на поставку</h2>
+<p id="helper">Выберите товары в каталоге или опишите задачу в комментарии.</p>
+<div id="rows"></div>
+<label>Город доставки<input id="city" autocomplete="address-level2" maxlength="120"></label>
+<label>Комментарий<textarea id="memo" maxlength="1200" rows="3" placeholder="Срок, цвет, размеры или контакт для связи"></textarea></label>
+<div class="send"><button class="gold" id="mail">Открыть письмо</button><button id="copy">Скопировать</button><button id="download">Скачать TXT</button></div>
+<p id="status" role="status"></p><p>Письмо откроется в вашей почтовой программе. Проверьте текст и отправьте на <strong>vtd.kamen@yandex.ru</strong>. Спецификацию можно приложить к письму.</p>
+<button class="back">Продолжить выбор</button></dialog>
+</body></html>

@@ -64,7 +64,7 @@
       $('#status').textContent = 'Добавьте товары или опишите, что нужно рассчитать.';
       $('#memo').focus();return '';
     }
-    const lines = ['Добрый день!','Прошу рассчитать поставку из Узбекистана.',''];
+    const lines = ['Добрый день!','Прошу рассчитать поставку.',''];
     for (const [id,value] of selected) {
       const c = lookup(id);
       lines.push(c.dataset.title+(c.closest('#hardware') ? ', '+c.querySelector('.sub').textContent : '')+(value.trim() ? ', '+value.trim() : ''));
@@ -76,7 +76,7 @@
   }
   $('#mail').onclick = () => {
     const body = message(); if (!body) return;
-    const url = 'mailto:vtd.kamen@yandex.ru?subject='+encodeURIComponent('Заявка на поставку из Узбекистана')+'&body='+encodeURIComponent(body);
+    const url = 'mailto:vtd.kamen@yandex.ru?subject='+encodeURIComponent('Заявка на поставку. ВТД Камень')+'&body='+encodeURIComponent(body);
     if (url.length > 1850) {$('#status').textContent = 'Для длинной заявки скачайте TXT и приложите файл к письму на vtd.kamen@yandex.ru.';return;}
     $('#status').textContent = 'Если почта не открылась, скопируйте заявку или скачайте файл.';
     location.href = url;
@@ -90,7 +90,7 @@
     const body=message();if (!body) return;
     const link=elem('a');
     link.href=URL.createObjectURL(new Blob(['\uFEFF',body],{type:'text/plain;charset=utf-8'}));
-    link.download='Заявка на поставку из Узбекистана.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+    link.download='Заявка на поставку. ВТД Камень.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),10000);
   };
   function show(c,colors=false) {
     const box=$('#info'), text=elem('div','','desc'), photo=elem('img'), title=elem('h2',c.querySelector('h3').textContent);
@@ -167,7 +167,7 @@
   let slide=0;
   for(const b of all('[data-dir]')) b.onclick=()=>{
     slide=(slide+Number(b.dataset.dir)+views.length)%views.length;
-    const [src,id,title]=views[slide];$('#scene').src='products/uz/'+src+'.webp';$('#scene').alt=title;
+    const [src,id,title]=views[slide];$('#scene').src='products/supplies/'+src+'.webp';$('#scene').alt=title;
     $('#sceneLink').href='#'+id;$('#sceneLink').textContent=title;
   };
   $('#sceneLink').onclick=e=>{e.preventDefault();show(lookup(views[slide][1]));};
