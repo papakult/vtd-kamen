@@ -45,6 +45,8 @@
     for (const [id,v] of selected) {
       const c = lookup(id), item = elem('div'), field = elem('input'), remove = elem('button','Убрать');
       field.placeholder = c.closest('#tiles,#panels') ? 'Площадь, м² и код' : 'Объем, размеры';
+      if(c.closest('#workwear')) field.placeholder='Размер, рост, шт.';
+      if(c.closest('#appliances,#climate')) field.placeholder='Количество, шт.';
       field.setAttribute('aria-label','Количество и параметры. '+c.dataset.title);
       field.maxLength = 120;
       field.value = v;
@@ -97,7 +99,12 @@
     if (c.closest('#hardware,#profiles,#tiles') || c.id==='primero') photo.className='object';
     const btn=elem('button','В заявку','pick'), next=elem('button','К каталогу','back'), actions=elem('div','','send');
     pick(btn,c);next.onclick=()=>detail.close();
-    text.append(title,c.querySelector('.sub').cloneNode(true),elem('p',c.querySelector('.notes').textContent),elem('p',c.closest('section').querySelector('.heading p').textContent));
+    text.append(title,c.querySelector('.sub').cloneNode(true),elem('p',c.querySelector('.notes').textContent));
+    if(!c.classList.contains('example')) text.append(elem('p',c.closest('section').querySelector('.heading p').textContent));
+    if(c.classList.contains('example')) {
+      photo.className='appliance';
+      text.append(elem('p','Изображение для примера. Внешний вид и комплектацию уточним при подборе.','illustration'));
+    }
     actions.append(btn,next);text.append(actions);box.replaceChildren(photo,text);
     const palette=c.querySelector('.palette');
     if (palette) {
@@ -156,6 +163,7 @@
   for(const b of all('[data-list]'))b.onclick=showList;
   $('#order .back').onclick=()=>{order.close();$('#catalog').scrollIntoView();};
   const views=[['18-15-1','eco7000','AKFA 7000 ECO'],['17-12-0','panel-mat','Панели AKFA BUILD'],['1-23-0','andromeda','Радиатор Andromeda'],['8-3-0','bkf50','Остекление BKF 50']];
+  views.splice(1,0,['workwear','work-suits','Спецодежда'],['fridge','refrigerators','Холодильники'],['washer','washing-machines','Стиральные машины']);
   let slide=0;
   for(const b of all('[data-dir]')) b.onclick=()=>{
     slide=(slide+Number(b.dataset.dir)+views.length)%views.length;
@@ -165,10 +173,13 @@
   $('#sceneLink').onclick=e=>{e.preventDefault();show(lookup(views[slide][1]));};
   for(const x of all('[data-list],.actions,#gallery,#searchbar,.tools'))x.hidden=false;
   function route(){
-    if(location.hash==='#catalog')return;
+    if(location.hash==='#catalog'){if(!$('#results').textContent) filter('');return;}
     const id=location.hash.slice(1), card=lookup(id);
     filter(groups.some(g=>g.id===id)?id:'');
     if(card)show(card);
   }
   sync();route();window.addEventListener('hashchange',route);
+  if(location.hash && groups.some(g=>g.id===location.hash.slice(1))) {
+    requestAnimationFrame(()=>document.getElementById(location.hash.slice(1)).scrollIntoView());
+  }
 })();
