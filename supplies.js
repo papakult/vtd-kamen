@@ -117,13 +117,15 @@
     if (colors) detail.scrollTop=box.querySelector('details').offsetTop;
   }
   const norm = s => s.toLowerCase().replaceAll('ё','е').replace(/[xх×]/g,'x').replace(/[^а-яa-z0-9]/g,'');
-  const search = new Map(cards.map(c=>[c,norm([c.dataset.title,c.dataset.alt,c.querySelector('.notes').textContent,c.querySelector('.sub').textContent,c.closest('section').querySelector('h2').textContent].join(' '))]));
+  const search = new Map(cards.map(c=>[c,norm([c.dataset.title,c.dataset.alt,c.querySelector('.notes').textContent,c.querySelector('.sub').textContent,c.closest('section').querySelector('h2').textContent,c.closest('#heat')?'отопительная техника':''].join(' '))]));
 
   function filter(group) {
 
     const query=norm(q.value);let count=0;
     for(const c of cards) {
-      c.hidden = group ? c.closest('section').id!==group : !search.get(c).includes(query);
+      const category = c.closest('.family').id;
+      const matches = category === group || (group === 'climate' && category === 'heat');
+      c.hidden = group ? !matches : !search.get(c).includes(query);
       if (!c.hidden) count++;
     }
     for(const f of groups) f.hidden=!f.querySelector('article:not([hidden])');
@@ -163,7 +165,7 @@
   for(const b of all('[data-list]'))b.onclick=showList;
   $('#order .back').onclick=()=>{order.close();$('#catalog').scrollIntoView();};
   const views=[['18-15-1','eco7000','AKFA 7000 ECO'],['17-12-0','panel-mat','Панели AKFA BUILD'],['1-23-0','andromeda','Радиатор Andromeda'],['8-3-0','bkf50','Остекление BKF 50']];
-  views.splice(1,0,['workwear','work-suits','Спецодежда'],['fridge','refrigerators','Холодильники'],['washer','washing-machines','Стиральные машины']);
+  views.splice(1,0,['workwear','work-suits','Спецодежда'],['fridge','refrigerators','Холодильники'],['washer','washing-machines','Стиральные машины'],['cooling','air-conditioners','Кондиционеры'],['boiler','heating-boilers','Отопительные котлы']);
   let slide=0;
   for(const b of all('[data-dir]')) b.onclick=()=>{
     slide=(slide+Number(b.dataset.dir)+views.length)%views.length;

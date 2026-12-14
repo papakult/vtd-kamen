@@ -142,3 +142,6 @@ dialog::backdrop{background:#050a0bd9}
 #workwear .uniforms article:has(.actions:not([hidden])) .notes{display:none}
 @media(max-width:1160px){.uniforms article{display:block}.uniforms article .actions{margin-top:10px}.uniforms figure img{aspect-ratio:1/1.13}}
 @media(max-width:780px){.uniforms{grid-template-columns:1fr}.uniforms figure img{aspect-ratio:1.6}}
+
+.choices a[data-filter="climate"]{overflow-wrap:normal;hyphens:auto}
+@media(max-width:480px){#catalog #climate h2{font-size:clamp(26px,7.6vw,33px)}}
