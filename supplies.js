@@ -45,6 +45,7 @@
     for (const [id,v] of selected) {
       const c = lookup(id), item = elem('div'), field = elem('input'), remove = elem('button','Убрать');
       field.placeholder = c.closest('#tiles,#panels') ? 'Площадь, м² и код' : 'Объем, размеры';
+      if(c.closest('#backpacks')) field.placeholder='Цвет, количество';
       if(c.closest('#workwear')) field.placeholder='Размер, рост, шт.';
       if(c.closest('#appliances,#climate')) field.placeholder='Количество, шт.';
       field.setAttribute('aria-label','Количество и параметры. '+c.dataset.title);
@@ -97,6 +98,7 @@
     title.id='detailTitle';
     photo.src=c.querySelector('.view').href;photo.alt=title.textContent;
     if (c.closest('#hardware,#profiles,#tiles') || c.id==='primero') photo.className='object';
+    if(c.closest('#backpacks')) photo.className='bag-photo';
     const btn=elem('button','В заявку','pick'), next=elem('button','К каталогу','back'), actions=elem('div','','send');
     pick(btn,c);next.onclick=()=>detail.close();
     text.append(title,c.querySelector('.sub').cloneNode(true),elem('p',c.querySelector('.notes').textContent));
@@ -119,13 +121,22 @@
   const norm = s => s.toLowerCase().replaceAll('ё','е').replace(/[xх×]/g,'x').replace(/[^а-яa-z0-9]/g,'');
   const search = new Map(cards.map(c=>[c,norm([c.dataset.title,c.dataset.alt,c.querySelector('.notes').textContent,c.querySelector('.sub').textContent,c.closest('section').querySelector('h2').textContent,c.closest('#heat')?'отопительная техника':''].join(' '))]));
 
-  function filter(group) {
+  const bagTypes = $('#backpacks .bag-types');
+  const bagButtons = all('[data-bags]');
+  for(const button of bagButtons) button.onclick=()=>{
+    q.value='';
+    filter('backpacks',button.dataset.bags);
+    history.replaceState(null,'','#backpacks');
+  };
+  function filter(group,kind='all') {
+    bagTypes.hidden=!!q.value.trim();
+    for(const button of bagButtons) button.setAttribute('aria-pressed',button.dataset.bags===kind);
 
     const query=norm(q.value);let count=0;
     for(const c of cards) {
       const category = c.closest('.family').id;
       const matches = category === group || (group === 'climate' && category === 'heat');
-      c.hidden = group ? !matches : !search.get(c).includes(query);
+      c.hidden = group ? !matches || (kind!=='all' && c.dataset.kind!==kind) : !search.get(c).includes(query);
       if (!c.hidden) count++;
     }
     for(const f of groups) f.hidden=!f.querySelector('article:not([hidden])');
